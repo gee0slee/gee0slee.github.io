@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精冻传媒第一区精区_精冻传媒第一区企业品牌资讯_精冻传媒第一区行业观察</title>
+<meta name="description" content="精冻传媒第一区精区品牌官方网站，呈现精冻传媒第一区在内容制作、品牌传播与区域服务上的实力，提供最新动态、项目案例与行业观察。">
+<meta name="keywords" content="精冻传媒第一区精区,精冻传媒第一区,精冻传媒,区域传媒,品牌传播,内容制作">
+<meta name="author" content="精冻传媒第一区">
+<meta property="og:title" content="精冻传媒第一区精区_精冻传媒第一区企业品牌资讯">
+<meta property="og:description" content="精冻传媒第一区精区品牌官方网站，介绍服务能力、代表项目与行业观察。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#14202b;
+  --ink-soft:#3b4a57;
+  --brand:#0f5c6b;
+  --brand-deep:#0a3f4a;
+  --accent:#d9743a;
+  --accent-soft:#f6e5db;
+  --line:#d9e2e6;
+  --bg:#f6f9fa;
+  --card:#ffffff;
+  --muted:#5d6f7b;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700;color:var(--ink);}
+h2{font-size:clamp(1.35rem,2.4vw,2rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;
+}
+.skip:focus{left:1em;top:1em;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;letter-spacing:.02em;font-size:clamp(1.02rem,1.7vw,1.28rem);
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:8px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav a{
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.35rem 0;position:relative;
+}
+.nav a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);
+  transition:width .25s ease;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand-deep);text-decoration:none;}
+.nav a:hover::after,.nav a:focus-visible::after{width:100%;}
+.nav a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:3px;}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#0a3f4a 0%,#0f5c6b 48%,#15707f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 22%,rgba(217,116,58,.38),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:2.4rem;align-items:center;padding:clamp(3rem,7vw,5.6rem) 0;
+}
+.hero h1{color:#fff;font-size:clamp(1.6rem,3.5vw,2.7rem);margin-bottom:.6em;}
+.hero h1 em{font-style:normal;color:#ffd9bf;}
+.hero-lead{color:#dcecef;font-size:clamp(.98rem,1.3vw,1.1rem);max-width:38em;}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72em 1.5em;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c4632c;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.2);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid #ffd9bf;outline-offset:3px;}
+.hero-figure{border-radius:16px;overflow:hidden;box-shadow:0 22px 46px rgba(0,0,0,.28);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{
+  position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:0 0 clamp(2rem,4vw,3rem);
+}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:.9rem 1rem;
+}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.9rem);color:#ffd9bf;}
+.stat span{font-size:.85rem;color:#cfe3e7;}
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.18em;
+  color:var(--brand);background:#e4f0f2;padding:.25em .8em;border-radius:999px;margin-bottom:.8rem;
+}
+.section-head p{color:var(--muted);margin-bottom:0;}
+/* about grid */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.about-figure img{border-radius:14px;aspect-ratio:16/11;object-fit:cover;box-shadow:0 14px 34px rgba(20,32,43,.12);}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem;}
+.about-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-left:4px solid var(--brand);border-radius:10px;padding:.75rem 1rem;font-size:.95rem;
+}
+.about-list b{color:var(--brand-deep);}
+/* services */
+.bg-alt{background:#eef4f6;}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.5rem;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:0 18px 38px rgba(15,92,107,.16);border-color:var(--brand);
+}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;background:#e4f0f2;color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:1.05rem;margin-bottom:.9rem;
+}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:0;}
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;}
+.filter-bar label{font-weight:700;font-size:.9rem;color:var(--brand-deep);}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4em 1em;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;font-weight:600;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.search-input{
+  margin-left:auto;border:1px solid var(--line);border-radius:999px;padding:.5em 1.1em;
+  font-size:.9rem;min-width:min(240px,60vw);background:#fff;color:var(--ink);
+}
+.search-input:focus{outline:2px solid var(--brand);outline-offset:1px;}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(20,32,43,.14);}
+.work img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);padding:.2em .7em;border-radius:999px;letter-spacing:.05em;
+}
+.work h3{font-size:1.02rem;margin:0;}
+.work p{font-size:.88rem;color:var(--muted);margin:0;}
+.work-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--muted);padding-top:.5rem;border-top:1px dashed var(--line);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28em .85em;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#a8501f;font-weight:700;}
+.like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+/* news */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  display:grid;grid-template-columns:132px 1fr;gap:1.1rem;padding:1.1rem;align-items:center;
+}
+.news-item time{font-weight:800;color:var(--brand);font-size:.9rem;display:block;}
+.news-item h3{font-size:1rem;margin:0 0 .35rem;}
+.news-item p{font-size:.9rem;color:var(--muted);margin:0;}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
+.faq-q .mark{color:var(--accent);font-weight:800;transition:transform .25s;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-a p{padding:0 0 1rem;margin:0;color:var(--muted);font-size:.93rem;}
+.faq-item.open .faq-a{max-height:24rem;}
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#0a3f4a,#15707f);color:#fff;border-radius:18px;
+  padding:clamp(2rem,5vw,3.2rem);display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:#dcecef;margin-bottom:0;}
+.cta .btn-primary{margin-top:1.2rem;}
+/* footer */
+footer{background:#0c2b33;color:#c3d7db;padding:2.6rem 0 1.6rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+footer a{color:#c3d7db;}
+footer a:hover{color:#ffd9bf;}
+.copy{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#93aeb4;}
+/* toast & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,140%);
+  background:#14202b;color:#fff;padding:.7rem 1.4rem;border-radius:10px;font-size:.9rem;
+  z-index:99;transition:transform .3s ease;box-shadow:0 12px 28px rgba(0,0,0,.3);
+}
+.toast.show{transform:translate(-50%,0);}
+.backtop{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:80;
+  opacity:0;visibility:hidden;transition:all .3s;box-shadow:0 8px 20px rgba(15,92,107,.35);
+}
+.backtop.show{opacity:1;visibility:visible;}
+.backtop:hover{background:var(--brand-deep);}
+.backtop:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .about-grid{grid-template-columns:1fr;}
+  .card-grid,.work-grid{grid-template-columns:repeat(2,1fr);}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{display:none;width:100%;order:3;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.2rem;padding:.6rem 0;}
+  .nav a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line);}
+  .header-inner{flex-wrap:wrap;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .card-grid,.work-grid{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;gap:.5rem;}
+  .search-input{margin-left:0;width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"精冻传媒第一区",
+  "alternateName":["精冻传媒第一区精区","精冻传媒"],
+  "description":"精冻传媒第一区精区品牌官方网站，聚焦内容制作、品牌传播与区域服务能力。",
+  "url":"https://www.jingdongmedia-firstzone.example/",
+  "foundingDate":"2018",
+  "areaServed":"中国"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">精冻传媒<span>第一区</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌简介</a></li>
+        <li><a href="#services">核心业务</a></li>
+        <li><a href="#works">代表案例</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <h1>精冻传媒第一区：以<em>内容力</em>驱动品牌传播的区域伙伴</h1>
+      <p class="hero-lead">精冻传媒第一区精区立足区域市场，专注视频内容制作、品牌整合传播与新媒体运营，用可被感知的创意与稳定交付的流程，帮助合作品牌在真实场景中建立长期信任。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">查看代表案例</a>
+        <a class="btn btn-ghost" href="#contact">预约沟通</a>
+      </div>
+    </div>
+    <figure class="hero-figure" style="margin:0;">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="精冻传媒第一区团队在剪辑室讨论视频内容制作方案" loading="eager">
+    </figure>
+  </div>
+  <div class="wrap hero-stats">
+    <div class="stat"><b>8 年</b><span>区域传播服务经验</span></div>
+    <div class="stat"><b>1200+</b><span>累计交付内容项目</span></div>
+    <div class="stat"><b>36 支</b><span>自有制作与运营团队</span></div>
+    <div class="stat"><b>92%</b><span>客户年度续约比例</span></div>
+  </div>
+</section>
+
+<main id="main">
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌简介</span>
+        <h2>精冻传媒第一区是谁</h2>
+        <p>理解一个区域品牌的传播需求，先要理解它每天面对的人、场景与节奏。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>精冻传媒第一区成立于 2018 年，是一支以内容制作能力为根基的传播团队。我们不做脱离场景的空泛提案，而是从品牌真实的产品、门店、活动与用户故事出发，把复杂的信息拆解成有节奏、有画面、可被记住的内容。</p>
+          <p>在精冻传媒第一区精区的实践中，团队逐步形成了“策略—拍摄—剪辑—投放—复盘”的一体化工作流程。每一个项目都会留下可复用的素材资产与数据记录，让传播的每一步都有据可循，也让合作方在后续节点上具备持续运营的能力。</p>
+          <ul class="about-list">
+            <li><b>区域深耕：</b>熟悉本地消费习惯与内容语境，提案更贴近真实投放环境。</li>
+            <li><b>稳定交付：</b>标准化拍摄与审片流程，节点清晰，修改边界明确。</li>
+            <li><b>数据复盘：</b>投放后提供内容表现与流量结构分析，指导下一次创作。</li>
+            <li><b>长期陪跑：</b>以季度节奏推进内容规划，而非一次性的单点执行。</li>
+          </ul>
+        </div>
+        <figure class="about-figure" style="margin:0;">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=70" alt="精冻传媒第一区精区项目会议现场，团队围绕作品排期进行讨论" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="bg-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">核心业务</span>
+        <h2>我们为品牌提供的四类核心能力</h2>
+        <p>从一次活动到一整年的传播规划，能力模块可以单独使用，也可以组合协同。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">影</div>
+          <h3>品牌视频制作</h3>
+          <p>覆盖品牌形象片、产品短片、门店实拍与访谈纪录片。团队提供脚本策划、分镜设计、现场拍摄与多版本剪辑，确保成片在不同平台尺寸下都有清晰的信息重点。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">传</div>
+          <h3>整合传播策划</h3>
+          <p>围绕新品发布、周年节点与季度营销，制定内容主题、渠道组合与排期节奏，把一次传播拆成多条可执行线索，并给出预算分配与效果预估的参考方案。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">运</div>
+          <h3>新媒体运营</h3>
+          <p>负责账号内容规划、日常更新与评论区维护，维持稳定的输出频率。通过选题库与素材库的沉淀，让账号内容风格保持一致，也让热点响应更从容。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">活</div>
+          <h3>活动与现场记录</h3>
+          <p>为展会、快闪与线下沙龙提供影像记录与即时传播支持，包括现场短视频、图文直播与活动后的成片交付，帮助活动在结束之后仍能持续产生内容价值。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">数</div>
+          <h3>内容数据复盘</h3>
+          <p>整理发布后的播放、互动与转化数据，形成周期性报告，指出哪些选题、结构与封面更有效，帮助品牌逐步建立属于自己的内容判断标准。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">培</div>
+          <h3>团队内容培训</h3>
+          <p>面向品牌自有团队开展短视频拍摄、剪辑与选题培训，提供可直接使用的拍摄清单与模板，让日常内容生产不再完全依赖外部资源。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">代表案例</span>
+        <h2>精冻传媒第一区精区近期项目精选</h2>
+        <p>按业务类型筛选，或输入关键词快速查找相关项目。</p>
+      </div>
+      <div class="filter-bar">
+        <label for="workSearch">项目检索</label>
+        <input class="search-input" id="workSearch" type="search" placeholder="输入项目或行业关键词，如“餐饮”“品牌片”">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="video" aria-pressed="false">品牌视频</button>
+        <button class="chip" data-filter="event" aria-pressed="false">活动传播</button>
+        <button class="chip" data-filter="social" aria-pressed="false">新媒体运营</button>
+      </div>
+      <div class="work-grid" id="workGrid">
+        <article class="work" data-cat="video" data-keywords="餐饮 品牌片 门店">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="精冻传媒第一区为餐饮品牌拍摄品牌形象片时的门店场景" loading="lazy">
+          <div class="work-body">
+            <span class="tag">品牌视频</span>
+            <h3>连锁餐饮品牌年度形象片</h3>
+            <p>以门店日常与厨师动作为主线，完成 5 支系列短片，用于门店大屏与线上渠道分发。</p>
+            <div class="work-meta">
+              <span>2026 · 区域连锁</span>
+              <button class="like-btn" aria-pressed="false" data-likes="86">♡ <span>86</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="event" data-keywords="展会 现场 快闪">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=70" alt="精冻传媒第一区记录线下展会活动时的现场画面" loading="lazy">
+          <div class="work-body">
+            <span class="tag">活动传播</span>
+            <h3>行业展会现场传播支持</h3>
+            <p>两天会期完成现场短视频与图文更新，展后 48 小时内交付完整活动回顾片。</p>
+            <div class="work-meta">
+              <span>2026 · 制造业</span>
+              <button class="like-btn" aria-pressed="false" data-likes="64">♡ <span>64</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="social" data-keywords="新媒体 账号 运营">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70" alt="精冻传媒第一区新媒体运营团队在电脑前安排内容排期" loading="lazy">
+          <div class="work-body">
+            <span class="tag">新媒体运营</span>
+            <h3>本地生活账号季度运营</h3>
+            <p>建立选题库与固定更新节奏，单季度完成 72 条原创内容，互动率稳步提升。</p>
+            <div class="work-meta">
+              <span>2026 · 本地生活</span>
+              <button class="like-btn" aria-pressed="false" data-likes="97">♡ <span>97</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="video" data-keywords="产品 短片 科技">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="精冻传媒第一区拍摄产品短片时的摄影机与灯光布置" loading="lazy">
+          <div class="work-body">
+            <span class="tag">品牌视频</span>
+            <h3>智能硬件新品发布短片</h3>
+            <p>围绕产品核心功能设计 30 秒与 90 秒双版本，兼顾信息密度与观看节奏。</p>
+            <div class="work-meta">
+              <span>2025 · 科技硬件</span>
+              <button class="like-btn" aria-pressed="false" data-likes="73">♡ <span>73</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="event" data-keywords="沙龙 快闪 线下">
+          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=70" alt="精冻传媒第一区为城市快闪活动设计的内容拍摄动线" loading="lazy">
+          <div class="work-body">
+            <span class="tag">活动传播</span>
+            <h3>城市快闪活动影像记录</h3>
+            <p>规划三条拍摄动线，现场同步产出 12 条短内容，覆盖活动全时段传播需求。</p>
+            <div class="work-meta">
+              <span>2025 · 城市文旅</span>
+              <button class="like-btn" aria-pressed="false" data-likes="58">♡ <span>58</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="social" data-keywords="教育 账号 内容">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="精冻传媒第一区教育类账号内容创作讨论场景" loading="lazy">
+          <div class="work-body">
+            <span class="tag">新媒体运营</span>
+            <h3>教育机构内容栏目搭建</h3>
+            <p>设计固定栏目与主持人设，完成从零到一的账号启动与首月内容发布。</p>
+            <div class="work-meta">
+              <span>2025 · 教育培训</span>
+              <button class="like-btn" aria-pressed="false" data-likes="81">♡ <span>81</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="bg-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行业动态</span>
+        <h2>精冻传媒第一区观察与项目资讯</h2>
+        <p>记录团队在内容创作与区域传播上的持续思考。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div><time datetime="2026-11-18">2026.11.18</time></div>
+          <div>
+            <h3>精冻传媒第一区完成年度内容资产库梳理</h3>
+            <p>团队完成近三年素材的分类与标签化整理，形成可检索的内容资产清单，项目启动时的素材调用效率明显提升，新项目可以更快进入创作阶段。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div><time datetime="2026-10-26">2026.10.26</time></div>
+          <div>
+            <h3>区域品牌短视频的三个常见误区</h3>
+            <p>实践中我们看到不少品牌把重点放在画面质感，却忽略了信息的清晰度与场景的真实感。对区域受众来说，能看到熟悉的生活细节，往往比精良的特效更有说服力。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div><time datetime="2026-09-12">2026.09.12</time></div>
+          <div>
+            <h3>精冻传媒第一区精区参与的秋季活动传播复盘</h3>
+            <p>连续两天的线下活动累计产出 20 余条现场内容，其中带有人物同期声的片段互动表现更突出，也为后续活动的内容设计提供了新的参考方向。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div><time datetime="2026-08-05">2026.08.05</time></div>
+          <div>
+            <h3>如何让内容排期真正落地</h3>
+            <p>排期不是把发布日期写满，而是要让拍摄、审片与素材复核的时间都有明确归属。稳定的节奏比密集的更新更能撑起一个账号的长期表现。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于合作的几个常见疑问</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个视频项目通常需要多长时间？<span class="mark">+</span></button>
+          <div class="faq-a"><p>常规品牌短片从正式立项到交付约需 3 至 5 周，包含策划、拍摄与两轮修改。若涉及多场景外拍或复杂动画，时间会相应延长，项目启动时会给出明确的节点表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">修改次数如何约定？<span class="mark">+</span></button>
+          <div class="faq-a"><p>前期脚本与分镜阶段提供两轮调整，成片剪辑阶段包含两轮修改。双方在合同中明确修改范围与超出后的计费方式，避免后期反复带来时间损耗。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">素材版权与使用范围如何界定？<span class="mark">+</span></button>
+          <div class="faq-a"><p>团队使用的音乐、字体与素材均经过授权确认。交付时会在项目文件中列出可用范围，如需长期多平台投放，可提前沟通扩展授权方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否支持长期内容合作？<span class="mark">+</span></button>
+          <div class="faq-a"><p>支持按季度或年度合作。长期合作会配备固定对接人与内容规划表，并根据每期数据复盘调整选题方向，让内容投入的连续性更充分体现出来。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>聊聊你的内容计划</h2>
+          <p>无论是单支品牌短片，还是整年的传播规划，都可以先进行一次简短沟通。我们会根据目标与预算给出可执行的方案建议，并说明每个阶段需要配合的事项。</p>
+          <button class="btn btn-primary" id="copyBtn">复制联系邮箱</button>
+          <button class="btn btn-ghost" id="shareBtn">分享本页</button>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=70" alt="精冻传媒第一区精区团队与客户沟通内容方案的场景" style="border-radius:14px;aspect-ratio:4/3;object-fit:cover;" loading="lazy">
+          <p style="margin-top:1rem;font-size:.9rem;">邮箱：<a href="mailto:hello@jingdongmedia-firstzone.example" style="color:#ffd9bf;">hello@jingdongmedia-firstzone.example</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>精冻传媒第一区</h3>
+        <p>以内容力驱动区域品牌传播，提供视频制作、整合传播与新媒体运营服务。精冻传媒第一区精区持续记录项目实践与行业观察。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">品牌简介</a></li>
+          <li><a href="#services">核心业务</a></li>
+          <li><a href="#works">代表案例</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li><a href="mailto:hello@jingdongmedia-firstzone.example">hello@jingdongmedia-firstzone.example</a></li>
+          <li><a href="#contact">预约项目沟通</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 精冻传媒第一区 保留所有权利。页面内容为品牌展示用途。</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var works=document.querySelectorAll('.work');
+  var search=document.getElementById('workSearch');
+  var activeFilter='all';
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var shown=0;
+    works.forEach(function(w){
+      var catOk=(activeFilter==='all')||w.dataset.cat===activeFilter;
+      var text=(w.textContent+' '+(w.dataset.keywords||'')).toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var show=catOk&&qOk;
+      w.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    if(q&&shown===0){
+      toast('未找到匹配项目，请更换关键词');
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      activeFilter=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.likes,10);
+      var span=btn.querySelector('span');
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        span.textContent=base;
+        btn.firstChild.nodeValue='♡ ';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        span.textContent=base+1;
+        btn.firstChild.nodeValue='♥ ';
+        toast('已为该项目点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2400);
+  }
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var mail='hello@jingdongmedia-firstzone.example';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(function(){
+        toast('联系邮箱已复制到剪贴板');
+      },function(){
+        toast('复制失败，请手动记录：'+mail);
+      });
+    }else{
+      toast('当前浏览器不支持自动复制，请手动记录：'+mail);
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      toast('请复制浏览器地址栏链接分享给同事');
+    }
+  });
+
+  var backtop=document.getElementById('backtop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backtop.classList.add('show');}
+    else{backtop.classList.remove('show');}
+  });
+  backtop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
